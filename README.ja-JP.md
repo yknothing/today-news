@@ -105,3 +105,5 @@ pnpm dev
 
 ## ライセンス
 MIT © ourongxing
+
+このリポジトリは[newsnext/newsnow](https://github.com/newsnext/newsnow)のフォークです。アップストリームの内容は引き続き上記のMITライセンスの下にあり、アップストリームのライセンス本文と著作権表示は[LICENSE](./LICENSE)にそのまま保持されています。このフォークにおけるyknothingが権利を持つ変更および追加部分は、同じLICENSEファイルに含まれるMIT + NO CLAUDE License (MITNC-1.0)の下で提供されます。

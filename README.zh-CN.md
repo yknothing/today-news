@@ -106,6 +106,8 @@ pnpm dev
 
 [MIT](./LICENSE) © ourongxing
 
+本仓库是 [newsnext/newsnow](https://github.com/newsnext/newsnow) 的 fork。上游内容仍采用上述 MIT 许可证，上游许可证原文和版权声明完整保留在 [LICENSE](./LICENSE) 中。本 fork 中由 yknothing 拥有的修改和新增内容采用 MIT + NO CLAUDE License (MITNC-1.0)，同样收录在 LICENSE 文件中。
+
 ## 赞赏
 如果本项目对你有所帮助，可以给小猫买点零食。如果需要定制或者其他帮助，请通过下列方式联系备注。
 
