@@ -127,3 +127,5 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for detailed guidelines on how to contrib
 ## License
 
 [MIT](./LICENSE) © ourongxing
+
+This repository is a fork of [newsnext/newsnow](https://github.com/newsnext/newsnow). The upstream material remains under the MIT License above, and the upstream license text and copyright notice are kept verbatim in [LICENSE](./LICENSE). Modifications and additions in this fork owned by yknothing are licensed under the MIT + NO CLAUDE License (MITNC-1.0), included in the same LICENSE file.
